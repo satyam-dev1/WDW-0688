@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 10 - E-commerce Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Times New Roman", serif;
+        }
+
+        /* Mobile first: everything in a column */
+        .navbar {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            padding: 1rem 2%;
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        .logo {
+            display: inline-block;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.8rem;
+            list-style: none;
+        }
+
+        .actions {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .menu a,
+        .actions a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+        }
+
+        .menu a:hover,
+        .actions a:hover {
+            color: #f39c12;
+        }
+
+        .content {
+            display: block;
+            clear: both;
+            padding: 0.2rem;
+        }
+
+        /* Larger screens: everything in a row */
+        @media (min-width: 769px) {
+            .navbar {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+
+            .menu {
+                flex-direction: row;
+                gap: 2rem;
+            }
+        }
+        .content {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.menu a:hover,
+.actions a:hover {
+    text-decoration: underline;
+}
+body {
+    border: 1px solid black;
+    margin: 20px;
+    min-height: 350px;
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ShopEase</div>
+
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="actions">
+            <a href="#">Cart &#128722;</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <div class="content">
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div>
+
+</body>
+</html>
