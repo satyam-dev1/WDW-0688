@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 7 - Navigation Menu</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+        }
+
+        .box {
+            border: 1px solid black;
+            padding: 5px;
+            padding-bottom: 30px;
+        }
+
+        /* block: takes full width */
+        header {
+            display: block;
+            background-color: #ccc;
+            text-align: center;
+            padding: 30px 10px 10px;
+        }
+
+        /* inline: stays within the line */
+        header span {
+            display: inline;
+            color: red;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        /* inline-block menu */
+        .menu1 li {
+            display: inline-block;
+            background-color: lightblue;
+            padding: 8px;
+            margin-right: 8px;
+        }
+
+        /* float menu */
+        .menu2 li {
+            float: left;
+            background-color: lightgreen;
+            padding: 8px;
+            margin-right: 8px;
+        }
+
+        /* clear: stops overlap after float */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+
+        <header>My <span>Website</span> Navigation</header>
+
+        <ul class="menu1">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <ul class="menu2">
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">Messages</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
+
+        <div class="clear"></div>
+
+    </div>
+
+</body>
+</html>
