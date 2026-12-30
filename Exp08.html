@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 8 - Student Profile Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Flex container */
+        .container {
+            display: flex;
+            flex-direction: row;      /* cards in a row */
+            justify-content: center;  /* center on main axis */
+            align-items: center;      /* center on cross axis */
+            flex-wrap: wrap;          /* next line if no space */
+            gap: 20px;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 220px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Circle with initials */
+        .avatar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: #1a73e8;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            color: #555;
+            font-size: 14px;
+            margin: 2px 0;
+        }
+        body {
+    border: 1px solid black;
+    margin: 20px;
+}
+
+.container {
+    min-height: 300px;
+}
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="avatar">JK</div>
+            <h3>Jeet Kumar</h3>
+            <p>B.Tech - CSE</p>
+            <p>Roll No: 21CS1007</p>
+            <p>1st Year</p>
+        </div>
+
+        <div class="card">
+            <div class="avatar">AR</div>
+            <h3>Asha Rani</h3>
+            <p>B.Tech - IT</p>
+            <p>Roll No: 21IT1012</p>
+            <p>1st Year</p>
+        </div>
+
+        <div class="card">
+            <div class="avatar">RK</div>
+            <h3>Rohit Kumar</h3>
+            <p>B.Tech - ECE</p>
+            <p>Roll No: 21EC1009</p>
+            <p>1st Year</p>
+        </div>
+    </div>
+
+</body>
+</html>
