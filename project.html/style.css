@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Header */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2874a6;
+    color: white;
+    padding: 10px 20px;
+}
+
+.header input {
+    padding: 8px;
+    width: 200px;
+    border: none;
+}
+
+.header button {
+    padding: 8px 12px;
+    border: none;
+    background-color: orange;
+    cursor: pointer;
+}
+
+/* Menu */
+.menu {
+    background-color: #1b4f72;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* Banner */
+.banner {
+    background-color: #ffcc66;
+    text-align: center;
+    padding: 40px 10px;
+}
+
+.banner a {
+    display: inline-block;
+    background-color: #1b4f72;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+/* Products */
+.heading {
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 200px;
+    padding: 15px;
+    text-align: center;
+}
+
+.card:hover {
+    box-shadow: 0 0 10px gray;
+}
+
+.image {
+    font-size: 80px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+.card button {
+    background-color: orange;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* About and Footer */
+.about {
+    text-align: center;
+    padding: 20px;
+}
+
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
